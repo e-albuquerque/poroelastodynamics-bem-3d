@@ -1,0 +1,13 @@
+# Fortran build artifacts
+*.o
+*.obj
+*.mod
+*.smod
+*.exe
+porobem3d
+
+# Python virtual environment, caches & Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
